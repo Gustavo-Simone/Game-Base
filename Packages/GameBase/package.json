@@ -1,0 +1,23 @@
+{
+  "name": "com.gustavosimone.gamebase",
+  "version": "1.0.0",
+  "displayName": "Unity Game Base (Settings, Pause & TimeScale)",
+  "description": "Drop-in Unity 6 foundation package combining decoupled Game Settings (Audio, Graphics, Display, Persistence), Reference-Counted Multi-Source Pause System, and Curve-Driven TimeScale / Bullet-Time Manager.",
+  "unity": "6000.6",
+  "dependencies": {
+    "com.unity.ugui": "2.0.0"
+  },
+  "author": {
+    "name": "Gustavo Simone",
+    "url": "https://github.com/Gustavo-Simone"
+  },
+  "keywords": [
+    "unity",
+    "game-base",
+    "settings",
+    "pause",
+    "timescale",
+    "bullet-time",
+    "solid"
+  ]
+}
