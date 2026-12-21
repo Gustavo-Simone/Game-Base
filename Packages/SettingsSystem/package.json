@@ -1,0 +1,22 @@
+{
+  "name": "com.gustavosimone.settingssystem",
+  "version": "1.0.0",
+  "displayName": "Unity Settings System",
+  "description": "Decoupled, SOLID game settings architecture for Unity 6 with persistent storage abstraction, auto-boot initialization, audio/graphics/display/FPS controls, reactive C# events, and a ready-to-use UI menu.",
+  "unity": "6000.6",
+  "dependencies": {
+    "com.unity.ugui": "2.0.0"
+  },
+  "author": {
+    "name": "Gustavo Simone",
+    "url": "https://github.com/Gustavo-Simone"
+  },
+  "keywords": [
+    "unity",
+    "settings",
+    "options-menu",
+    "graphics",
+    "audio",
+    "solid"
+  ]
+}
